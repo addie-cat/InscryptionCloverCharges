@@ -10,7 +10,7 @@ namespace CloverCharges
     [BepInDependency("cyantist.inscryption.api", BepInDependency.DependencyFlags.HardDependency)]
     public class Plugin : BaseUnityPlugin
     {
-        public const string PluginGuid = "addiecat.clovercharges";
+        public const string PluginGuid = "addiecat.inscryption.clovercharges";
         public const string PluginName = "Clover Charges";
         public const string PluginVersion = "1.0.0";
 
