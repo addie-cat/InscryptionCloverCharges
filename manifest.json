@@ -1,6 +1,6 @@
 {
     "name": "CloverCharges",
-    "version_number": "1.0.0",
+    "version_number": "1.0.2",
     "website_url": "https://github.com/addie-cat/CloverCharges",
     "description": "Adds stacking antichallenges that grant additional uses of the Clover.",
     "dependencies": [
